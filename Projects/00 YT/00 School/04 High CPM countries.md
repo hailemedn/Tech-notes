@@ -8,14 +8,10 @@ The primary high-CPM markets you are targeting are **Tier 1 English-speaking cou
 
 The core target group includes:
 
-- **United States (US)**
-    
-- **United Kingdom (UK)**
-    
+- United States (US)
+- United Kingdom (UK)
 - **Canada (CA)**
-    
 - **Australia (AU)**
-    
 - **New Zealand (NZ)**
 
 

@@ -1,6 +1,6 @@
 {
   "cssTheme": "Minimal",
-  "textFontFamily": "Hack,Courier New,Cascadia Mono,Courier",
+  "textFontFamily": "Courier New,Courier,Syne Mono,Hack,Cascadia Mono",
   "interfaceFontFamily": "",
   "baseFontSize": 14,
   "theme": "obsidian",

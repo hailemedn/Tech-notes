@@ -1,5 +1,5 @@
 26.09.29  11.57  
-tags: [[npc]] [[noc]] 
+tags: [[npc]] [[noc]] [[ps]]
 # 05 Sy failure causes Threshold
 
 |                         | SLR                        | STR      | Gx                     |

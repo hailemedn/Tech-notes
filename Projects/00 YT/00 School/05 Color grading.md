@@ -1,8 +1,11 @@
 26.11.10  05.28  
 tags: [[yt]]
-# 05 Master Capcut color grading
+# 05 Color grading
 
 ---
+
+Video title: Master Capcut color grading
+
 Under adjust tab
 
 ## COLOR

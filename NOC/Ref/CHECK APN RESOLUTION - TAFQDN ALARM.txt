@@ -8,7 +8,13 @@ dig -b 10.43.33.38 @10.43.32.4 apn
 
 
 mdc1 ta01
-dig -b 10.43.33.38 @10.43.32.4 s11.sgwnodes.saf.epc.mnc002.mcc636.3gppnetwork.org srv
+dig -b 10.43.33.39 @10.43.32.4 s11.sgwnodes.saf.epc.mnc002.mcc636.3gppnetwork.org srv
+
+
+dig -b 10.43.33.39 @10.43.32.4 nodata.apn.epc.mnc011.mcc460.3gppnetwork.org naptr
+
+
+
 
 
 

@@ -19,12 +19,43 @@ cmm alarm history list --pid 40882 --startTime "2026-09-21 21:47:00" --endTime "
 
 cmm alarm active list --startTime "2026-09-21 09:15:00" --endTime "2026-09-21 09:16:00" | grep -i LSS_externalLinkDownsgs
 
+cmm alarm active show 2346489 
+cmm alarm active show 2346488 
+cmm alarm active show 2346487 
+cmm alarm active show 2346407 
+cmm alarm active show 2346313 
+cmm alarm active show 2346278 
+
 
 
 CREATE TRACE WITHOUT DISABLING ON CMM 
 cmm callTraceJob list | grep 636020114623587  
 cmm callTraceJob show imsi~636020116025273 | grep trace 
 cmm traceData create --imsi 636020116025273 --traceID 682 
+
+cmm callTraceJob show imsi~636020119495453 | grep -e imsi -e trace
+cmm callTraceJob show imsi~636023101865579 | grep -e imsi -e trace
+cmm callTraceJob show imsi~636020103690926 | grep -e imsi -e trace
+cmm callTraceJob show imsi~636020108240570 | grep -e imsi -e trace
+cmm callTraceJob show imsi~636020111418253 | grep -e imsi -e trace
+cmm callTraceJob show imsi~636020138219940 | grep -e imsi -e trace
+
+cmm traceData create --imsi 636020119495453 --traceID 2017
+cmm traceData create --imsi 636023101865579 --traceID 2018
+cmm traceData create --imsi 636020103690926 --traceID 2019
+cmm traceData create --imsi 636020108240570 --traceID 2023
+cmm traceData create --imsi 636020111418253 --traceID 2021
+cmm traceData create --imsi 636020138219940 --traceID 2022
+
+
+251777192275      636020119495453
+251726114744      636023101865579
+251799100248      636020103690926
+251712707680      636020108240570
+251799365000      636020111418253
+251716379108      636020138219940
+
+
 
  
 CMM TRACE 
@@ -121,7 +152,7 @@ cmm m3uaLinkSetInfo list --network NA0
  
 
  
-
+timedatectl
  
 
      

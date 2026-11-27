@@ -4,121 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "79b3cba72793d567",
+        "id": "77b401378c360066",
         "type": "tabs",
         "children": [
           {
-            "id": "4fbffd482b3bc336",
+            "id": "4d2e5b0179959d2c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "coding/JS Dom continued.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "JS Dom continued"
-            }
-          },
-          {
-            "id": "ea76aecaa8b10b84",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "infra/OS command line, commands.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "OS command line, commands"
-            }
-          },
-          {
-            "id": "68660de55448b837",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "coding/API Intro.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "API Intro"
-            }
-          },
-          {
-            "id": "96770e29584c67ba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "coding/Database intro.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Database intro"
-            }
-          },
-          {
-            "id": "f17333d80cb39443",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "coding/unable to start mongodb.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "unable to start mongodb"
-            }
-          },
-          {
-            "id": "55d1eb588c671594",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "coding/Authentication & Security.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Authentication & Security"
-            }
-          },
-          {
-            "id": "955aaa73a83d58c0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "coding/Level one authentication.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Level one authentication"
-            }
-          },
-          {
-            "id": "b2d022484ac17989",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "infra/os/OS command line, commands.md",
+                "file": "NOC/Notes/08 NPC Vms.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -133,16 +28,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "OS command line, commands"
+              "title": "08 NPC Vms"
             }
           },
           {
-            "id": "2459372c24482091",
+            "id": "a8e44af1a0c7533a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "infra/os/OS command line, commands.md",
+                "file": "Projects/00 YT/01 FreeForm/00 JT01 Plan.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -157,321 +52,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "OS command line, commands"
-            }
-          },
-          {
-            "id": "fc94e6d3e3cd4dd9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NOC/Notes/00 Roaming scenario.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "00 Roaming scenario"
-            }
-          },
-          {
-            "id": "8b0da6773c223074",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NOC/Notes/02 ECM and EMM.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "02 ECM and EMM"
-            }
-          },
-          {
-            "id": "37133dabc53f1e8f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NOC/Notes/03 Excel Basics.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "03 Excel Basics"
-            }
-          },
-          {
-            "id": "52c933e8da5a71c3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NOC/Notes/04 Gy and Sy failure cause to watch out for.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "04 Gy and Sy failure cause to watch out for"
-            }
-          },
-          {
-            "id": "d971ae3821689bfe",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NOC/Notes/04 Gy and Sy failure cause to watch out for.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "04 Gy and Sy failure cause to watch out for"
-            }
-          },
-          {
-            "id": "a149e676d6bdffdf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NOC/Notes/07 IP Classes overview.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "07 IP Classes overview"
-            }
-          },
-          {
-            "id": "ebcc0f358fb34507",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "tags/cmg.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "cmg"
-            }
-          },
-          {
-            "id": "089d5b8323e84d2f",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "dc6c2476875e12db",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ReseachInfo/00 Typing lessons tools.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "00 Typing lessons tools"
-            }
-          },
-          {
-            "id": "9848babeb95ce37a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "templates/FeedBack.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "FeedBack"
-            }
-          },
-          {
-            "id": "8dbf4f9ab2bdd601",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "templates/JTracker.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "JTracker"
-            }
-          },
-          {
-            "id": "b10b38caa3f96992",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "coding/using environment variables.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "using environment variables"
-            }
-          },
-          {
-            "id": "488d34c9c2422b74",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "coding/oAuth 2.0, how to implement signin with google, Level 6.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "oAuth 2.0, how to implement signin with google, Level 6"
-            }
-          },
-          {
-            "id": "0f3e5381edaa4408",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "coding/React Intro.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "React Intro"
-            }
-          },
-          {
-            "id": "eff02e7990424c59",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "coding/Intermediate JS.md",
-                "mode": "source",
-                "backlinks": true,
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Intermediate JS"
+              "title": "00 JT01 Plan"
             }
           }
-        ],
-        "currentTab": 19
+        ]
       }
     ],
     "direction": "vertical"
@@ -546,7 +130,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "templates/full note.md",
+                "file": "NOC/Notes/08 NPC Vms.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -556,7 +140,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for full note"
+              "title": "Backlinks"
             }
           },
           {
@@ -602,8 +186,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -616,35 +199,36 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "8dbf4f9ab2bdd601",
+  "active": "4d2e5b0179959d2c",
   "lastOpenFiles": [
-    "Projects/00 YT/00 FB/01 Improvements for shorts.md",
-    "Projects/00 YT/00 FB/00 FB _Az Chike.md",
+    "NOC/Notes/00 Roaming scenario.md",
+    "NOC/Notes/01 Historical context.md",
+    "NOC/Notes/02 ECM and EMM.md",
+    "NOC/Notes/03 Excel Basics.md",
+    "NOC/Notes/04 Gy and Sy failure cause to watch out for.md",
+    "NOC/Notes/05 Sy failure causes Threshold.md",
+    "NOC/Notes/06 TAC, LAC.md",
+    "NOC/Notes/07 IP Classes overview.md",
+    "NOC/Notes/08 NPC Vms.md",
+    "Projects/00 YT/000 Journey Tracer/02 JT02.md",
     "Projects/00 YT/000 Journey Tracer/01 JT01.md",
     "Projects/00 YT/000 Journey Tracer/00 JT0.md",
+    "Projects/00 YT/01 FreeForm/01 JT02 Plan.md",
+    "Projects/00 YT/01 FreeForm/00 JT01 Plan.md",
     "templates/JTracker.md",
     "Projects/00 YT/000 Journey Tracer/000 JT Overview.md",
-    "Projects/00 YT/00 School/00 Way forward for Yt shorts.md",
-    "Projects/00 YT/00 School/00 Skills to dev.md",
-    "Projects/00 YT/00 School/05 Master Capcut color grading.md",
+    "Projects/00 YT/00 FB/00 FB _Az Chike.md",
+    "Projects/00 YT/00 FB/01 Improvements for shorts.md",
+    "Projects/00 YT/00 FB/02 JT0 Weekly analytics overview.md",
     "Projects/00 YT/00 School/03 Edit PRO YT videos in Capcut.md",
+    "Projects/00 YT/00 School/05 Color grading.md",
+    "Projects/00 YT/00 School/04 High CPM countries.md",
     "Projects/00 YT/00 School/03 Our own version of YT Editing.md",
     "Projects/00 YT/00 School/02 Schedule for shorts channel.md",
-    "Projects/00 YT/00 School/04 High CPM countries.md",
-    "ReseachInfo/00 Typing lessons tools.md",
-    "tags/jt.md",
-    "tags/frontend.md",
-    "NOC/Notes/07 IP Classes overview.md",
-    "NOC/Notes/06 TAC, LAC.md",
-    "NOC/Notes/05 Sy failure causes Threshold.md",
-    "NOC/Notes/04 Gy and Sy failure cause to watch out for.md",
-    "NOC/Notes/03 Excel Basics.md",
-    "NOC/Notes/02 ECM and EMM.md",
-    "NOC/Notes/01 Historical context.md",
-    "NOC/Notes/00 Roaming scenario.md",
-    "Projects/00 YT/000 Journey Tracer/01 JT1",
     "Projects/00 YT/00 School/01 YT Shorts.md",
-    "templates/Note.md",
+    "Projects/00 YT/00 School/00 Way forward for Yt shorts.md",
+    "Projects/00 YT/01 FreeForm",
+    "Projects/00 YT/000 Journey Tracer/01 JT1",
     "Projects/00 YT/000 Journey Tracer",
     "NOC/Ref/fqdn.txt",
     "NOC/Ref/Trouble Tickets (TT's).txt",
@@ -653,7 +237,6 @@
     "NOC/Ref/RATING GROUP.txt",
     "NOC/Ref/PS Core nodes - Advanced searches ITSM.txt",
     "NOC/Ref/Mon checks.txt",
-    "NOC/Ref/IMSIs.txt",
     "NOC/WF/Docs/CS Core/4G + VoLTE/IMS Network.JPG",
     "NOC/WF/Docs/PS core/Volte Architecture.PNG",
     "attachments/Pasted image 20250101041451.png",

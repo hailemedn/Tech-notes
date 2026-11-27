@@ -1,5 +1,5 @@
 2026-08-19
-Tags: [[npc]] [[cmg]] [[noc]]
+Tags: [[npc]] [[cmg]] [[noc]] [[ps]]
 
 # 04 Gy and Sy failure cause to watch out for
 

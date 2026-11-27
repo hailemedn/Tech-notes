@@ -1,26 +1,24 @@
 
-Alarms
-KPIs
+alarms + nodes
+KPIs + nodes
 Gy failures
 Sy failures
-Csd PAM, SM MEs
-lastPcmd
+csd PAM, SM MEs
+lastPcmd, lastSPcmd
 updates?
-Filling up ongoing issues
+ongoing issues
 
 
 
-OnGoing
+OG
 - netact without nsp kpi's
 - s8	
-- bios upgrade for remaining VMs
+- mdc1dea alarms
 
 
 
 UN
-
 - mpesa check traces, concile with beza mail
-- close cc
 
 
 
