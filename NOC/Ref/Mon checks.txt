@@ -1,24 +1,34 @@
 
-alarms + nodes
-KPIs + nodes
-Gy failures
-Sy failures
-csd PAM, SM MEs
-lastPcmd, lastSPcmd
-updates?
-ongoing issues
-
+- alarms + nodes
+- KPIs + nodes
+- Gy failures
+- Sy failures
+- csd PAM, SM MEs
+- lastPcmd, lastSPcmd
+- updates?
+- ongoing issues
 
 
 OG
-- netact without nsp kpi's
-- s8	
-- mdc1dea alarms
+-
+
 
 
 
 UN
+-
+
+
+
+
+BackBUrner
 - mpesa check traces, concile with beza mail
+- s8
+- communicationDegradationOrLost alarm
+
+
+
+
 
 
 
